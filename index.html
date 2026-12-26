@@ -55,6 +55,13 @@ body{background:var(--bg);color:var(--tx);font-family:'Cormorant Garamond',Georg
 .ft{text-align:center;padding:10px;color:#181818;font-size:6px}
 .rl{margin:8px 10px;padding:14px;background:#0a0a0a;border:1px solid #2a2415;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:13px;line-height:1.5;color:#b5b1a6}
 .rl h2{font-size:16px;font-weight:700;color:var(--au);margin-bottom:8px}.rlv{display:grid;grid-template-columns:1fr 1fr;gap:12px}.rlv span{display:block;font-size:12px;color:#8d8a82}.rlv b{font-size:22px;color:var(--tx)}.rlv small{font-size:14px}
+#FL{font-size:12px!important}
+.mz{margin:0 10px 8px;padding:12px;background:var(--cd);border:1px solid #2a2415;border-radius:8px;font-family:'DM Sans',sans-serif}
+.mz h3{font-size:13px;font-weight:700;color:var(--au)}.mz p{font-size:12px;color:#a9a599;margin-top:2px}
+.mzg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;height:132px;margin-top:8px}
+.mzg button{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-width:0;padding:0 0 4px;border:0;border-radius:6px;background:none;color:#a9a599;font:500 11px 'DM Sans',sans-serif;cursor:pointer}
+.mzg i{display:block;width:72%;margin:3px 0 5px;border-radius:3px 3px 0 0;background:#5e4d22}.mzg em{font-style:normal;font-size:10.5px;letter-spacing:-.02em}
+.mzg button[aria-pressed=true]{background:rgba(212,168,67,.12);color:#fff;font-weight:700}.mzg button[aria-pressed=true] i{background:var(--au)}
 .rlb{display:flex;gap:6px;margin-top:10px}.rlb button{min-height:38px;padding:0 12px;border-radius:8px;border:1px solid #2a2415;background:none;color:#8d8a82;font:600 13px 'DM Sans',sans-serif;cursor:pointer}.rlb button[aria-pressed=true]{border-color:var(--au);color:var(--au)}.rlk{display:flex;gap:14px;justify-content:center;font-size:12px}
 .rl p{margin-top:8px}.rl .rls{font-weight:700;font-size:14px}.rl svg{display:block;width:100%;max-width:560px;height:auto;margin:8px auto 0}
 </style></head><body>
@@ -76,6 +83,7 @@ body{background:var(--bg);color:var(--tx);font-family:'Cormorant Garamond',Georg
 <div class="trow"><div class="bar" id="CB" style="padding:0"></div><button class="mbtn sf" id="MB"></button></div>
 <div class="sa"><div class="sh"><div><span class="yb sf" id="YB">2026</span><span class="sf" id="FL" style="font-size:9px;margin-left:4px;display:none"></span></div><div class="gi sf"><div class="gp" id="GP"></div><div style="font-size:9px;color:#444" id="GS"></div></div></div>
 <div class="tk" id="TK"><div id="TPH"></div><div class="tn" id="TN"></div><div class="tfl" id="TF"></div><div class="tth sf" id="TT">2026</div></div><div class="tix sf" id="TX"></div></div>
+<section class="mz" id="MZ" style="display:none"></section>
 <div class="cd"><div class="cdtl sf" id="IQ"></div><div class="ir"><div class="hb"><div class="yr sf">2005</div><div class="vl dm" id="H5"></div></div><div class="aw">→</div><div class="hb"><div class="yr sf" id="HL"></div><div class="vl bd" id="HN"></div></div><div class="it sf" id="IX"></div></div><div class="si sf" id="SI"></div></div>
 <div class="cd"><div class="cdtl sf" id="BT"></div><div class="g3" id="BG"></div></div>
 <div class="dbox g2" id="DB" style="display:none"></div>
@@ -468,4 +476,4 @@ window.addEventListener('touchend',()=>drg=false);
 
 bCH();bLB();bCB();bST();bHistBtn();R();
 </script>
-<script src="reality.js?v=3"></script></body></html>
+<script src="reality.js?v=4"></script></body></html>
